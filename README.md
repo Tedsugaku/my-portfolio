@@ -1,7 +1,9 @@
 # my-portfolio
 my first work at phantom
-these are the foundations of my personal website, created using html and tailwind.
+these are the foundations of my personal website, created using html and tailwind css. I include some of this stuff:
 
-- about me and what I do
+- who I am
+- what I like
+- why I want to learn programming
 - a dog
-- the best organization
+- the best nonprofit community
